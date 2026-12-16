@@ -14,4 +14,4 @@ jobs:
     # Check to make sure the https cert is ok
     runs-on: ubuntu-latest
     steps:
-      - run: curl https://soaphub.org
+      - run: curl -v https://soaphub.org
